@@ -1,0 +1,16 @@
+# Environment Variables & Secrets
+.env
+.env.local
+
+# Python Caches & Virtual Environments
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# SQLite Database
+*.db
+
+# OS System Files
+.DS_Store
+Thumbs.db
